@@ -15,7 +15,7 @@ int main()
 
     // Setup FPS Counter
     sf::Font font;
-    if (!font.openFromFile("/Users/sam/Documents/C/Arial.ttf")) {
+    if (!font.openFromFile("/System/Library/Fonts/Supplemental/Arial.ttf")) {
         std::cerr << "Error loading font\n";
         return -1;
     }
